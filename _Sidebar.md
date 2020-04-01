@@ -1,0 +1,1 @@
+*[Installation](https://github.com/ashima-24/interactive_systems.wiki.git)
