@@ -1,6 +1,6 @@
 ## Bill of Materials
 ### List of Components
-* 1. 1 Raspberry Pi Zero W (without headers),available[ here](https://www.adafruit.com/product/805)
+* 1. 1 Raspberry Pi Zero W (without headers),available[ here](https://www.youtube.com/watch?v=0Ah1zy2aVMc)
 * 1. 1 Adafruit Powerboost 500C, available here
 * 1. 1 2x20 or 2 1x20 break-away male pin headers, available here, or here
 * 1. Some right angle pin headers (you will need 2 pins extracted), available here
