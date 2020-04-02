@@ -1,1 +1,1 @@
-Welcome to the interactive_systems wiki!
+Welcome to the Interactive Systems Course
