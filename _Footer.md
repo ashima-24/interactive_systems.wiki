@@ -1,1 +1,1 @@
-![Arduino](https://www.generationrobots.com/en/401867-arduino-uno-rev-3.html)
+![Arduino](https://en.wikipedia.org/wiki/Arduino_Uno)
