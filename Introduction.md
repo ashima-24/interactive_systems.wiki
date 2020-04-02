@@ -20,3 +20,5 @@
 
 ### Getting the Laser Cutted Parts
 SmartCam Basis V1 uses 3mm MDF or Hardboard. If you do not have access to a laser cutter, you can find one near you or use an online cutting service.
+
+![1](https://user-images.githubusercontent.com/44822013/78278666-a9663700-7516-11ea-918b-81af31185aa6.jpg)
