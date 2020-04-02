@@ -1,1 +1,1 @@
-* [Installing Arduino]
+![Arduino](https://www.generationrobots.com/en/401867-arduino-uno-rev-3.html)
