@@ -17,3 +17,6 @@
 * * solder iron and mat
 * * flat pliers
 * * diagonal cutters
+
+## Getting the Laser Cutted Parts
+SmartCam Basis V1 uses 3mm MDF or Hardboard. If you do not have access to a laser cutter, you can find one near you or use an online cutting service.
