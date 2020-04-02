@@ -1,4 +1,4 @@
-![alt=Arduino_Uno_-_R3](https://en.wikipedia.org/wiki/Arduino_Uno#/media/File:Arduino_Uno_-_R3.jpg)
+[[https://github.com/username/repository/blob/master/img/octocat.png|alt=octocat]]
 
 Hi All
 
