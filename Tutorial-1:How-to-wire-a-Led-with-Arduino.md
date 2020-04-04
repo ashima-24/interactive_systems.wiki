@@ -1,3 +1,15 @@
+### LED
+A light-emitting diode (LED) is a semiconductor light source that emits light when current flows through it. Electrons in the semiconductor recombine with electron holes, releasing energy in the form of photons. The color of the light (corresponding to the energy of the photons) is determined by the energy required for electrons to cross the band gap of the semiconductor.
+
+LEDs have many **advantages** over incandescent light sources, including:
+* Lower energy consumption
+* Longer lifetime 
+* Improved physical robustness
+* Smaller size and faster switching.
+
+LEDs are used in **applications** as diverse as aviation lighting, automotive headlamps, advertising, general lighting, traffic signals, camera flashes, lighted wallpaper, horticultural grow lights, and medical devices.
+
+
 ### Components Required:
 * LEDs 
 * Arduino Uno 
