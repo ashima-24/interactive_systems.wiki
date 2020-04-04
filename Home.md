@@ -3,4 +3,4 @@
 *  [Getting Started with Arduino Ide](https://github.com/ashima-24/interactive_systems/wiki/Getting-started-with-Arduino-Ide)
 * [Tutorial 1: How to wire a Led with Arduino](https://github.com/ashima-24/interactive_systems/wiki/Tutorial-1:-Wiring-Led-with-Arduino)
 
-* [Tutorial 2: How to wire a button with Arduino](https://github.com/ashima-24/interactive_systems/wiki/Tutorial-1:-Wiring-Led-with-Arduino)
+* [Tutorial 2: How to wire a button with Arduino](https://github.com/ashima-24/interactive_systems/wiki/Tutorial-2:-How-to-wire-button-with-Arduino)
