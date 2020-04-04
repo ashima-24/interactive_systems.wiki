@@ -1,5 +1,5 @@
-### LED
-A light-emitting diode (LED) is a semiconductor light source that emits light when current flows through it. Electrons in the semiconductor recombine with electron holes, releasing energy in the form of photons. The color of the light (corresponding to the energy of the photons) is determined by the energy required for electrons to cross the band gap of the semiconductor.
+### Working of an LED:
+A [light-emitting diode ](https://en.wikipedia.org/wiki/Light-emitting_diode)(LED) is a semiconductor light source that emits light when current flows through it. Electrons in the semiconductor recombine with electron holes, releasing energy in the form of photons. The color of the light (corresponding to the energy of the photons) is determined by the energy required for electrons to cross the band gap of the semiconductor.
 
 LEDs have many **advantages** over incandescent light sources, including:
 * Lower energy consumption
@@ -9,6 +9,8 @@ LEDs have many **advantages** over incandescent light sources, including:
 
 LEDs are used in **applications** as diverse as aviation lighting, automotive headlamps, advertising, general lighting, traffic signals, camera flashes, lighted wallpaper, horticultural grow lights, and medical devices.
 
+***
+
 
 ### Components Required:
 * LEDs 
@@ -17,10 +19,15 @@ LEDs are used in **applications** as diverse as aviation lighting, automotive he
 * Resistance (47 ohm)
 * Breadboard (optional)
 
+***
+
 ### Circuit Diagram:
 [ ![](https://user-images.githubusercontent.com/44822013/78422558-687a3980-7660-11ea-9022-e6c402907f60.png) ](https://user-images.githubusercontent.com/44822013/78422558-687a3980-7660-11ea-9022-e6c402907f60.png)
 
 You can also make circuit connection by taking help of this [link](https://www.youtube.com/watch?v=EFp6oE26__k).
+
+***
+
 ### Code:
 After making the connection between LED, resistor and  Arduino you can upload the below code in Arduino IDE.
 ```c
