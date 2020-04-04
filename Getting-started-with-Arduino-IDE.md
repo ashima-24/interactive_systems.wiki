@@ -12,5 +12,19 @@ A minimal Arduino C/C++ program consists of only two functions:
 _**Blink example**_
 Most Arduino boards contain a [light-emitting diode](https://en.wikipedia.org/wiki/Light-emitting_diode) (LED) and a current limiting resistor connected between pin 13 and ground, which is a convenient feature for many tests and program functions. A typical program used by beginners, akin to [Hello, World!](https://en.wikipedia.org/wiki/%22Hello,_World!%22_program), is "blink", which repeatedly blinks the on-board LED integrated into the Arduino board. This program uses the functions `pinMode()`, `digitalWrite()`, and `delay()`, which are provided by the internal libraries included in the IDE environment.
 
+```c
+#define LED_PIN 13                  // Pin number attached to LED.
 
+void setup() {
+    pinMode(LED_PIN, OUTPUT);       // Configure pin 13 to be a digital output.
+}
+
+void loop() {
+    digitalWrite(LED_PIN, HIGH);    // Turn on the LED.
+    delay(1000);                    // Wait 1 second (1000 milliseconds).
+    digitalWrite(LED_PIN, LOW);     // Turn off the LED.
+    delay(1000);                    // Wait 1 second.
+}
+
+```
 
