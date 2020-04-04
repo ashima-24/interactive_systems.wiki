@@ -27,4 +27,5 @@ void loop() {
 }
 
 ```
+![Power_and_Pin13_LED_on_Arduino_Compatible_Board](https://user-images.githubusercontent.com/44822013/78421677-c6efe980-7659-11ea-8432-c2822c8677e0.jpg)
 
