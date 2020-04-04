@@ -1,2 +1,9 @@
+### Components Required:
+* LEDs 
+* Arduino Uno 
+* Jumper wires 
+* Resistance (47Ohm)
+* Breadboard (optional)
 
-![blinking-arduino-uno](https://user-images.githubusercontent.com/44822013/78421742-42519b00-765a-11ea-852e-f041e6f83ec9.jpg)
+### Circuit Diagram:
+![GlowLED_suryaveer](https://user-images.githubusercontent.com/44822013/78422558-687a3980-7660-11ea-9022-e6c402907f60.png)
