@@ -13,5 +13,5 @@ _**Blink example**_
 Most Arduino boards contain a [light-emitting diode](https://en.wikipedia.org/wiki/Light-emitting_diode) (LED) and a current limiting resistor connected between pin 13 and ground, which is a convenient feature for many tests and program functions. A typical program used by beginners, akin to [Hello, World!](https://en.wikipedia.org/wiki/%22Hello,_World!%22_program), is "blink", which repeatedly blinks the on-board LED integrated into the Arduino board. This program uses the functions `pinMode()`, `digitalWrite()`, and `delay()`, which are provided by the internal libraries included in the IDE environment.
 
 
-<img width="640" alt="Arduino Software IDE" src="https://user-images.githubusercontent.com/44822013/78421113-8db57a80-7655-11ea-9961-05844043f5b4.png">
+
 
