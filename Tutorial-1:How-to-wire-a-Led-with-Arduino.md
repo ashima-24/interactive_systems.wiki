@@ -24,7 +24,8 @@ LEDs are used in **applications** as diverse as aviation lighting, automotive he
 ### Circuit Diagram:
 [ ![](https://user-images.githubusercontent.com/44822013/78422558-687a3980-7660-11ea-9022-e6c402907f60.png) ](https://user-images.githubusercontent.com/44822013/78422558-687a3980-7660-11ea-9022-e6c402907f60.png)
 
-You can also make circuit connection by taking help of this [link](https://www.youtube.com/watch?v=EFp6oE26__k).
+***
+**Youtube Link :** You can also make circuit connection by taking help of this [link](https://www.youtube.com/watch?v=EFp6oE26__k).
 
 ***
 
@@ -53,4 +54,6 @@ void loop() {
       delay(1000);                      // wait for a second
 }
 ```
+
+
 
