@@ -3,7 +3,15 @@ The Arduino [integrated development environment (IDE)](https://en.wikipedia.org/
 
 The Arduino IDE supports the languages [C](https://en.wikipedia.org/wiki/C_(programming_language)) and [C++](https://en.wikipedia.org/wiki/C%2B%2B) using special rules of code structuring. The Arduino IDE supplies a software library from the [Wiring](https://en.wikipedia.org/wiki/Wiring_(development_platform)) project, which provides many common input and output procedures. User-written code only requires two basic functions, for starting the sketch and the main program loop, that are compiled and linked with a program stub main() into an executable [cyclic executive](https://en.wikipedia.org/wiki/Cyclic_executive) program with the [GNU toolchain](https://en.wikipedia.org/wiki/GNU_toolchain), also included with the IDE distribution. The Arduino IDE employs the program avrdude to convert the executable code into a text file in hexadecimal encoding that is loaded into the Arduino board by a loader program in the board's firmware.
 
-### Sketch
+## Sketch
+A sketch is a program written with the Arduino IDE. Sketches are saved on the development computer as text files with the file extension .ino. 
+A minimal Arduino C/C++ program consists of only two functions:
+* `setup()`:This function is called once when a sketch starts after power-up or reset. It is used to initialize variables, input and output pin modes, and other libraries needed in the sketch. It is analogous to the function main().
+* `loop()`:After `setup()` function exits (ends), the `loop()` function is executed repeatedly in the main program. It controls the board until the board is powered off or is reset. It is analogous to the function `while(1)`.
+
+_**Blink example**_
+Most Arduino boards contain a [light-emitting diode](https://en.wikipedia.org/wiki/Light-emitting_diode) (LED) and a current limiting resistor connected between pin 13 and ground, which is a convenient feature for many tests and program functions. A typical program used by beginners, akin to [Hello, World!](https://en.wikipedia.org/wiki/%22Hello,_World!%22_program), is "blink", which repeatedly blinks the on-board LED integrated into the Arduino board. This program uses the functions `pinMode()`, `digitalWrite()`, and `delay()`, which are provided by the internal libraries included in the IDE environment.
+
 
 <img width="640" alt="Arduino Software IDE" src="https://user-images.githubusercontent.com/44822013/78421113-8db57a80-7655-11ea-9961-05844043f5b4.png">
 
