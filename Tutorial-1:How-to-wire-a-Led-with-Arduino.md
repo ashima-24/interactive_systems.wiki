@@ -2,7 +2,7 @@
 * LEDs 
 * Arduino Uno 
 * Jumper wires 
-* Resistance (47Ohm)
+* Resistance (47 ohm)
 * Breadboard (optional)
 
 ### Circuit Diagram:
