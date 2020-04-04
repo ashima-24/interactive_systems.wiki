@@ -8,7 +8,9 @@
 ### Circuit Diagram:
 [ ![](https://user-images.githubusercontent.com/44822013/78422558-687a3980-7660-11ea-9022-e6c402907f60.png) ](https://user-images.githubusercontent.com/44822013/78422558-687a3980-7660-11ea-9022-e6c402907f60.png)
 
+You can also do make circuit connection by taking help of this [link]().
 ### Code:
+After making the connection between LED, resistor and  Arduino you can upload the below code in Arduino IDE.
 ```c
 // Pin 13 has an LED connected on most Arduino boards.
 // initialize it with a variable:
@@ -32,3 +34,4 @@ void loop() {
       delay(1000);                      // wait for a second
 }
 ```
+You
