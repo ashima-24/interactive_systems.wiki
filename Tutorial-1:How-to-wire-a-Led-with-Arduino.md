@@ -54,6 +54,6 @@ void loop() {
       delay(1000);                      // wait for a second
 }
 ```
-
+With this you get an overview about how to wire LED with Arduino and now you can continue with next [tutorial 2]()
 
 
