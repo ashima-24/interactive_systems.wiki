@@ -1,4 +1,12 @@
-### Working of PushButton:
+### About Push button:
+A [push-button](https://en.wikipedia.org/wiki/Push-button) or simply button is a simple switch mechanism to control some aspect of a machine or a process. Buttons are typically made out of hard material, usually plastic or metal. The surface is usually flat or shaped to accommodate the human finger or hand, so as to be easily depressed or pushed.
+
+Push buttons or switches connect two points in a circuit when you press them. The example below turns on the built-in LED on pin 13 when you press the button.
+The "push-button" has been utilized in: 
+* Calculators
+* Push-button telephones
+* Kitchen appliances
+* Various other mechanical and electronic devices
 
 
 
@@ -19,7 +27,7 @@
 
 ***
 ### Youtube Link : 
-* You can also make circuit connection by taking help of this [link]().
+* You can also make circuit connection by taking help of this [link](https://www.youtube.com/watch?v=YWY_Is0L7fE).
 ***
 
 ### Code
