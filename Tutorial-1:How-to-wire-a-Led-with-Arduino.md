@@ -54,6 +54,6 @@ void loop() {
       delay(1000);                      // wait for a second
 }
 ```
-With this you get an overview about how to wire LED with Arduino and now you can continue with next [tutorial 2]()
+Great! you have finished your first tutorial. So Let's move on to next [tutorial 2](https://github.com/ashima-24/interactive_systems/wiki/Tutorial-2:-How-to-control-LED-with-Pushbutton)
 
 
