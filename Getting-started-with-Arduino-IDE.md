@@ -41,4 +41,4 @@ void loop() {
 
 ![blinking-arduino-uno](https://user-images.githubusercontent.com/44822013/78421742-42519b00-765a-11ea-852e-f041e6f83ec9.jpg)
 
-With this you will get an overview about how to use Arduino Ide and now you can continue with next [tutorial 1](https://github.com/ashima-24/interactive_systems/wiki/Tutorial-1:How-to-wire-a-Led-with-Arduino)
+With this you get an overview about how to use Arduino Ide and now you can continue with next [tutorial 1](https://github.com/ashima-24/interactive_systems/wiki/Tutorial-1:How-to-wire-a-LED-with-Arduino)
