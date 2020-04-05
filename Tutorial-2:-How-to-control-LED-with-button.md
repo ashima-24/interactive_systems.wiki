@@ -4,6 +4,10 @@
 
 
 ***
+### Components Required:
+
+***
+
 ### Circuit Diagram:
 
 ***
