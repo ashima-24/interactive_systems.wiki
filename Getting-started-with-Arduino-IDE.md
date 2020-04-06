@@ -15,6 +15,10 @@ A minimal Arduino C/C++ program consists of only two functions:
 * `setup()`: This function is called once when a sketch starts after reset button pressed. It is used to initialize variables, input and output pin modes, and other libraries needed in the sketch. It is analogous to the function main().
 * `loop()`: After `setup()` function exits (or ends), the `loop()` function is executed repeatedly in the main program. It controls the board until the board is powered off or is reset. It is analogous to the function `while(1)`.
 
+![A5_1](https://user-images.githubusercontent.com/44822013/78599949-5233cf80-7852-11ea-9e7d-3e45a3f0331e.png)
+
+
+
 ***
 
 
