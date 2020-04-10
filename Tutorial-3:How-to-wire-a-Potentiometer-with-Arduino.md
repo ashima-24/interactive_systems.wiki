@@ -20,6 +20,7 @@
 
 ### Youtube link:
 * You can also make circuit connection by taking help of this [link](https://www.youtube.com/watch?v=t9DEAreCD3g).
+> Note: Here in this video the Analog pin A0 has been selected and circuit diagram and code is given for Analog pin A2.
 
 
 ***
@@ -31,7 +32,7 @@
  * * turns on and off a light emitting diode(LED) connected to digital  
  * pin 13. The amount of time the LED will be on and off depends on
  * the value obtained by analogRead(). In the easiest case we connect
- * a potentiometer to analog pin 2.  http://arduino.berlios.de
+ * a potentiometer to analog pin A2. 
  *
  */
 
