@@ -83,3 +83,5 @@ void loop() {
   }
 }
 ```
+Fantastic! you have finished your second tutorial. Let's move on to next [tutorial 3](https://github.com/ashima-24/interactive_systems/wiki/Tutorial-3:How-to-wire-a-Potentiometer-with-Arduino) about Potentiometer.
+
