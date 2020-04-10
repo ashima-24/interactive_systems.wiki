@@ -9,14 +9,18 @@
 ### Components Required:
 * Arduino
 * Potentiometer
+* Jumper wires
 
 
 ***
 ### Circuit Diagram
 ![potentiometer](https://user-images.githubusercontent.com/44822013/78998600-3cbbef80-7b49-11ea-9bdb-3f5fe13045a8.jpg)
 
+***
+
 ### Youtube link:
-* 
+* You can also make circuit connection by taking help of this [link](https://www.youtube.com/watch?v=t9DEAreCD3g).
+
 
 ***
 
