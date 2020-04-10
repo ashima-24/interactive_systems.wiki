@@ -3,3 +3,5 @@
 * [Tutorial 1: How to wire a LED with Arduino](https://github.com/ashima-24/interactive_systems/wiki/Tutorial-1:How-to-wire-a-LED-with-Arduino)
 
 * [Tutorial 2: How to control LED with Push button with Arduino](https://github.com/ashima-24/interactive_systems/wiki/Tutorial-2:-How-to-control-LED-with-Pushbutton)
+
+* [Tutorial 3: How to wire Potentiometer with Arduino](https://github.com/ashima-24/interactive_systems/wiki/Tutorial-3:How-to-wire-a-Potentiometer-with-Arduino)
