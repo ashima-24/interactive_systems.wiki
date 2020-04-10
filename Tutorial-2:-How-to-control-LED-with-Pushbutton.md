@@ -29,7 +29,8 @@ The "push-button" has been utilized in:
 ### Youtube Link : 
 * You can also make circuit connection by taking help of this [link](https://www.youtube.com/watch?v=YWY_Is0L7fE).
 
-> Note: Here in this video the led pin is connected to digital pin 12 and Button is connected to pin 4
+> Note: Here in this video the led pin is connected to digital pin 12 and Button is connected to pin 4.
+ and circuit diagram & code is given Led at Digital pin 13 and momentary push button at pin 2.
 ***
 
 ### Code
